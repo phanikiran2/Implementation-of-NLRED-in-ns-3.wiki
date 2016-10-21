@@ -19,3 +19,4 @@
 
 ### Week 4 (October 13-19, 2016)
 - Build completes successfully after making the modifications.
+- Modified red.rst file.
