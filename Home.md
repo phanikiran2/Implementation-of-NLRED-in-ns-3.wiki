@@ -12,3 +12,10 @@
 ### Week 3 (September 29 - October 5,2016)
 - Submitted the pseudocode to course instructor.
 - Modified the header file and cc file.
+
+### Week 4 (October 06-12, 2016)
+- Created red-vs-nlred example file.
+- Made changes according to the specifications given by the instructor.
+
+### Week 4 (October 13-19, 2016)
+- Build completes successfully after making the modifications.
