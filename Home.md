@@ -17,6 +17,6 @@
 - Created red-vs-nlred example file.
 - Made changes according to the specifications given by the instructor.
 
-### Week 4 (October 13-19, 2016)
+### Week 5 (October 13-19, 2016)
 - Build completes successfully after making the modifications.
 - Modified red.rst file.
