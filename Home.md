@@ -20,3 +20,6 @@
 ### Week 5 (October 13-19, 2016)
 - Build completes successfully after making the modifications.
 - Modified red.rst file.
+
+### Week 6 (October 20-26, 2016)
+- Added the test case with NLRED enabled in red-queue-disc-test-suite.cc.
