@@ -33,12 +33,12 @@
 ##  Summary
 Successfully completed the implementation of NLRED in ns-3.
 
-### List of files modified:-
+### List of files modified:
 - `src/traffic-control/model/red-queue-disc.cc`
 - `src/traffic-control/model/red-queue-disc.h`
 - `src/traffic-control/examples/wscript`
 - `src/traffic-control/doc/red.rst`
 - `src/traffic-control/test/red-queue-disc-test-suite.cc`
 
-### List of files newly added:-
+### List of files newly added:
 - `src/traffic-control/examples/red-vs-nlred.cc`
