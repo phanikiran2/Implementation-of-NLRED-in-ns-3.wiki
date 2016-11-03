@@ -31,7 +31,7 @@
 - Successfully completed our project.
 
 ##  Summary
-- Successfully completed the implementation of NLRED in ns-3.
+Successfully completed the implementation of NLRED in ns-3.
 
 ### List of files modified:-
 - `src/traffic-control/model/red-queue-disc.cc`
